@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#eef2e4"/>
+<text x="410" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#2e4023">ARA 916 · Descoberta Científica</text>
+<text x="410" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#5a6b4a">dados simulados de exemplo · Cohen d = 4.71 · p (Welch) = 1.93e-07</text>
+<rect x="60" y="386" width="700" height="16" fill="#8a6b42"/>
+<path d="M 226 150 L 274 150 L 345 386 L 155 386 Z" fill="#ffffff" fill-opacity="0.55" stroke="#5a6b4a" stroke-width="3"/>
+<path d="M 187 267 L 313 267 L 342 386 L 158 386 Z" fill="#7aa5c4" fill-opacity="0.8"/>
+<line x1="250" y1="255" x2="250" y2="278" stroke="#2e4023" stroke-width="3"/>
+<line x1="234" y1="255" x2="266" y2="255" stroke="#2e4023" stroke-width="3"/>
+<line x1="234" y1="278" x2="266" y2="278" stroke="#2e4023" stroke-width="3"/>
+<text x="250" y="243" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#2e4023">11.38 ± 1.06</text>
+<text x="250" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#2e4023">controle (n=8)</text>
+<path d="M 546 150 L 594 150 L 665 386 L 475 386 Z" fill="#ffffff" fill-opacity="0.55" stroke="#5a6b4a" stroke-width="3"/>
+<path d="M 493 214 L 647 214 L 662 386 L 478 386 Z" fill="#c46b7a" fill-opacity="0.8"/>
+<line x1="570" y1="203" x2="570" y2="225" stroke="#2e4023" stroke-width="3"/>
+<line x1="554" y1="203" x2="586" y2="203" stroke="#2e4023" stroke-width="3"/>
+<line x1="554" y1="225" x2="586" y2="225" stroke="#2e4023" stroke-width="3"/>
+<text x="570" y="191" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#2e4023">16.38 ± 1.06</text>
+<text x="570" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#2e4023">tratamento (n=8)</text>
+<text x="410" y="450" text-anchor="middle" font-size="12" fill="#5a6b4a">nível do líquido = média · barra = ±1 desvio-padrão · simulação rotulada, sem medições reais</text>
+</svg>
